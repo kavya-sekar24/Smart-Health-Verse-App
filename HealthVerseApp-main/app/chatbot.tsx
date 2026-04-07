@@ -86,7 +86,6 @@ const HEALTH_TOPICS: HealthTopic[] = [
 // OpenRouter API Configuration - Free DeepSeek Access
 // OpenRouter API Configuration
 // OpenRouter API Configuration
-const OPENROUTER_API_KEY = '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';
 const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions';
 // Switch to V3 for faster response times
 const FREE_DEEPSEEK_MODEL = 'deepseek/deepseek-chat';
